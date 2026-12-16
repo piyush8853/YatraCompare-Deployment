@@ -1,0 +1,19 @@
+databases:
+  - name: yatracompare-db
+    plan: free
+    databaseName: yatracompare
+    user: yatracompare
+services:
+  - type: web
+    name: yatracompare
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --app-dir backend
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: yatracompare-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true

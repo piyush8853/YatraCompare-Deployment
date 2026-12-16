@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Log in | YatraCompare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="nav"><a class="brand" href="/"><span class="brand-icon">Y</span>Yatra<span>Compare</span></a><a
+            href="/">← Home</a></header>
+    <main class="auth-wrap">
+        <form id="loginForm" class="auth-card">
+            <p class="eyebrow dark">WELCOME BACK</p>
+            <h2>Log in</h2>
+            <p class="muted">Access your saved travel plans.</p><label>Email<input type="email" name="email"
+                    required></label><label>Password<input type="password" name="password" required
+                    minlength="8"></label><button class="btn">Log in</button>
+            <p id="message" class="form-message"></p>
+            <p class="muted">New here? <a href="signup.html">Create an account</a></p>
+        </form>
+    </main>
+    <script src="js/auth.js"></script>
+</body>
+
+</html>

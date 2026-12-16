@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Compare journeys | YatraCompare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="nav"><a class="brand" href="/"><span class="brand-icon">Y</span>Yatra<span>Compare</span></a>
+        <nav><a href="/">Home</a><a href="my-trips.html">My trips</a></nav>
+        <div class="nav-actions"><button class="theme" id="themeBtn">☾</button><a href="/login.html">Log in</a></div>
+    </header>
+    <main class="results">
+        <div class="results-head">
+            <div>
+                <p class="eyebrow dark">YOUR SEARCH RESULTS</p>
+                <h2 id="route">Your journey</h2>
+                <p class="muted" id="dateLabel"></p>
+            </div><a class="btn small" href="/">Edit search</a>
+        </div>
+        <div class="demo-note">Prototype inventory: these are sample listings, not live fares, availability or confirmed
+            bookings.</div>
+        <div class="toolbar"><label>Category<select id="category">
+                    <option value="all">All travel</option>
+                    <option value="bus">Bus</option>
+                    <option value="train">Train</option>
+                    <option value="flight">Flight</option>
+                    <option value="hotel">Hotel</option>
+                </select></label><label>Sort by<select id="sort">
+                    <option value="recommended">Recommended</option>
+                    <option value="price">Lowest price</option>
+                    <option value="rating">Top rated</option>
+                </select></label></div>
+        <div id="cards" class="cards">
+            <p>Loading options…</p>
+        </div>
+    </main>
+    <footer><a class="brand" href="/"><span class="brand-icon">Y</span>Yatra<span>Compare</span></a>
+        <p>Compare thoughtfully. Travel confidently.</p><small>© 2026 YatraCompare</small>
+    </footer>
+    <script src="js/results.js"></script>
+</body>
+
+</html>

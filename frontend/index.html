@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Compare travel options with YatraCompare.">
+    <title>YatraCompare — Your journey. Better choices.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="nav"><a class="brand" href="/"><span class="brand-icon">Y</span>Yatra<span>Compare</span></a>
+        <nav><a href="/">Home</a><a href="#features">Why us</a><a href="#how">How it works</a></nav>
+        <div class="nav-actions"><button class="theme" id="themeBtn" aria-label="Toggle theme">☾</button><a
+                href="login.html">Log in</a><a class="btn small" href="signup.html">Join free</a></div>
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-shade"></div>
+            <div class="hero-inner">
+                <p class="eyebrow">TRAVEL WELL. CHOOSE BETTER.</p>
+                <h1>Your journey.<br><i>Better choices.</i></h1>
+                <p class="hero-sub">Compare travel options in one place. Find the journey that fits your plans, time and
+                    budget.</p>
+            </div>
+            <div class="search-card">
+                <div class="tabs" id="tabs"><button class="selected" data-mode="all">✦ All travel</button><button
+                        data-mode="bus">▰ Bus</button><button data-mode="train">▤ Train</button><button
+                        data-mode="flight">✈ Flight</button><button data-mode="hotel">⌂ Hotel</button></div>
+                <form id="searchForm" class="search-grid"><label>FROM<input id="origin" required minlength="2"
+                            value="Delhi" placeholder="Starting point"></label><button type="button" id="swap"
+                        class="swap" aria-label="Swap">⇄</button><label>TO<input id="destination" required minlength="2"
+                            value="Jaipur" placeholder="Destination"></label><label>DEPARTURE<input id="travelDate"
+                            type="date" required></label><button class="btn search-btn">Search journeys
+                        <b>→</b></button></form>
+                <p class="hint">Compare options side by side. Booking is completed with the provider.</p>
+            </div>
+        </section>
+        <section class="intro section" id="features">
+            <div>
+                <p class="eyebrow dark">ONE SMARTER WAY TO PLAN</p>
+                <h2>Every option.<br><i>One clear view.</i></h2>
+            </div>
+            <p>No more jumping between tabs. Explore travel choices side by side, understand the trade-offs and choose
+                what works for you.</p>
+        </section>
+        <section class="feature-grid">
+            <article><span>↔</span>
+                <h3>Compare clearly</h3>
+                <p>Review price, duration, provider and useful details in one place.</p>
+            </article>
+            <article><span>✧</span>
+                <h3>Choose confidently</h3>
+                <p>Spot options marked for low price, quick journeys or balanced value.</p>
+            </article>
+            <article><span>◎</span>
+                <h3>Plan your budget</h3>
+                <p>Get a simple cost overview before continuing to a provider.</p>
+            </article>
+        </section>
+        <section class="how section" id="how">
+            <p class="eyebrow">SIMPLE BY DESIGN</p>
+            <h2>Travel planning, <i>made lighter.</i></h2>
+            <div class="steps">
+                <article><b>01</b>
+                    <h3>Tell us your plan</h3>
+                    <p>Enter your route and travel date.</p>
+                </article>
+                <article><b>02</b>
+                    <h3>Compare options</h3>
+                    <p>Review options together and sort by what matters.</p>
+                </article>
+                <article><b>03</b>
+                    <h3>Choose your way</h3>
+                    <p>Continue with a provider when partner links are configured.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer><a class="brand" href="/"><span class="brand-icon">Y</span>Yatra<span>Compare</span></a>
+        <p>Compare thoughtfully. Travel confidently.</p><small>© 2026 YatraCompare · Startup MVP</small>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

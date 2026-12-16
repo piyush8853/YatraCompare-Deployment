@@ -1,0 +1,11 @@
+# Launch checklist
+- [ ] Install Python and run locally
+- [ ] Test health endpoint
+- [ ] Test registration/login and token-protected trips
+- [ ] Confirm PostgreSQL database persistence
+- [ ] Push repository to GitHub
+- [ ] Deploy Render Blueprint
+- [ ] Test deployed URL and logs
+- [ ] Restrict CORS and configure secrets
+- [ ] Add privacy policy and terms before public user acquisition
+- [ ] Keep sample inventory visibly labelled as demo
